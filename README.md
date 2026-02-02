@@ -173,4 +173,4 @@ Use the sidebar dropdown to select different OpenAI models (GPT-4o recommended f
 
 ## License
 
-Internal use only - University of Vienna, Department of Sociology
+Internal use only
